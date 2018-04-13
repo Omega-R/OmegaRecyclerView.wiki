@@ -1,5 +1,5 @@
-![](https://github.com/Omega-R/OmegaRecyclerView/blob/master/images/viewpager_scale.gif)
-![](https://github.com/Omega-R/OmegaRecyclerView/blob/master/images/viewpager_vertical.gif)
+![](https://github.com/Omega-R/OmegaRecyclerView/blob/master/images/viewpager_scale.gif?raw=true" width="300" height="533")
+![](https://github.com/Omega-R/OmegaRecyclerView/blob/master/images/viewpager_vertical.gif?raw=true" width="300" height="533")
 
 For usage just add OmegaPagerRecyclerView
 ```
