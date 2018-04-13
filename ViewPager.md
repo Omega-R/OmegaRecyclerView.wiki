@@ -1,3 +1,19 @@
+* Supported transformers
+    * [AccordionTransformer]([AccordionTransformer](https://github.com/Omega-R/OmegaRecyclerView/wiki/AccordionTransformer))
+    * [BackgroudToForegroundTransformer](https://github.com/Omega-R/OmegaRecyclerView/wiki/BackgroudToForegroundTransformer)
+    * [CubeInTransformer](https://github.com/Omega-R/OmegaRecyclerView/wiki/CubeInTransformer)
+    * [CubeOutTransformer](https://github.com/Omega-R/OmegaRecyclerView/wiki/CubeOutTransformer)
+    * [DepthPageTransformer](https://github.com/Omega-R/OmegaRecyclerView/wiki/DepthPageTransformer)
+    * [FadeTransformer](https://github.com/Omega-R/OmegaRecyclerView/wiki/FadeTransformer)
+    * [FlipTransformer](https://github.com/Omega-R/OmegaRecyclerView/wiki/FlipTransformer)
+    * [ForegroundToBackground](https://github.com/Omega-R/OmegaRecyclerView/wiki/ForegroundToBackground)
+    * [RotateDownTransformer](https://github.com/Omega-R/OmegaRecyclerView/wiki/RotateDownTransformer)
+    * [RotateUpTransformer](https://github.com/Omega-R/OmegaRecyclerView/wiki/RotateUpTransformer)
+    * [StackTransformer](https://github.com/Omega-R/OmegaRecyclerView/wiki/StackTransformer)
+    * [TabletTransformer](https://github.com/Omega-R/OmegaRecyclerView/wiki/TabletTransformer)
+    * [ZoomInTransformer](https://github.com/Omega-R/OmegaRecyclerView/wiki/ZoomInTransformer)
+    * [ZoomOutSlideTransformer](https://github.com/Omega-R/OmegaRecyclerView/wiki/ZoomOutSlideTransformer)
+
 <img src="https://github.com/Omega-R/OmegaRecyclerView/blob/master/images/viewpager_vertical.gif" width="300" height = "533">    <img src="https://github.com/Omega-R/OmegaRecyclerView/blob/master/images/viewpager_scale.gif" width="300" height = "533">
 
 For usage just add OmegaPagerRecyclerView
