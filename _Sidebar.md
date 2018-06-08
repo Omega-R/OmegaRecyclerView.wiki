@@ -1,6 +1,6 @@
   * [ViewPager Transformers](https://github.com/Omega-R/OmegaRecyclerView/wiki/ViewPager)
     * [AccordionTransformer](https://github.com/Omega-R/OmegaRecyclerView/wiki/AccordionTransformer)
-    * [BackgroundToForegroundTransformer](https://github.com/Omega-R/OmegaRecyclerView/wiki/BackgroudToForegroundTransformer)
+    * [BackgroudToForegroundTransformer](https://github.com/Omega-R/OmegaRecyclerView/wiki/BackgroudToForegroundTransformer)
     * [CubeInTransformer](https://github.com/Omega-R/OmegaRecyclerView/wiki/CubeInTransformer)
     * [CubeOutTransformer](https://github.com/Omega-R/OmegaRecyclerView/wiki/CubeOutTransformer)
     * [DepthPageTransformer](https://github.com/Omega-R/OmegaRecyclerView/wiki/DepthPageTransformer)
