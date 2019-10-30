@@ -16,7 +16,7 @@ public interface StickyAdapter<T extends RecyclerView.ViewHolder> {
 
 }
 ```
-5) Specify stickyMode inside your xml file. Possible variants: **Header**, **Middle**. By default we use Header stickyMode.
+5) Specify stickyMode inside your xml file. Possible variants: **Header**, **Middle**. By default we use Header mode.
 ```
     <com.omega_r.libs.omegarecyclerview.OmegaRecyclerView
         android:id="@+id/recycler_list"
@@ -25,6 +25,8 @@ public interface StickyAdapter<T extends RecyclerView.ViewHolder> {
         app:stickyMode="Header" />
 ```
 
+# StickyHeader mode
+<img src="https://github.com/Omega-R/OmegaRecyclerView/blob/feature/update_readme/images/sticky_header.gif"  width="300" height="533">
 
-<img src="https://github.com/Omega-R/OmegaRecyclerView/blob/feature/update_readme/images/sticky_header.gif">
-<img src="https://github.com/Omega-R/OmegaRecyclerView/blob/feature/update_readme/images/sticky_middle.gif">
+# StickyMiddle mode
+<img src="https://github.com/Omega-R/OmegaRecyclerView/blob/feature/update_readme/images/sticky_middle.gif" width="300" height="533">
