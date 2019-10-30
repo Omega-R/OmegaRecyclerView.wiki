@@ -1,5 +1,3 @@
-# Usage
-
 1) Create your own RecyclerView.Adapter class.
 2) Create "Sticky" ViewHolder. 
 3) Implement ```StickyAdapter<T extends RecyclerView.ViewHolder>```(T it's your "Sticky" ViewHolder).
