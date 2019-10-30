@@ -1,3 +1,6 @@
+Sticky mode allows you to easily create sticky elements for RecyclerView using a LinearLayoutManager in either vertical or horizontal orientation.
+
+# Usage
 1) Create your own RecyclerView.Adapter class.
 2) Create "Sticky" ViewHolder. 
 3) Implement ```StickyAdapter<T extends RecyclerView.ViewHolder>```(T it's your "Sticky" ViewHolder).
